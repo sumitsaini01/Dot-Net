@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="ConstructorsAndObjectInitializers/ConstructorsAndObjectInitializers.csproj" Id="557a9f21-6194-4ce6-ac4f-d5e994d7b12b" />
+  <Project Path="Inheritance/Inheritance.csproj" Id="407568c5-e1f6-4467-b99f-fdc9ff567337" />
+  <Project Path="Properties/Properties.csproj" Id="d59b5bde-786a-4558-a72e-76fcfa319702" />
+  <Project Path="StaticMembers/StaticMembers.csproj" Id="d61a9bee-1665-4124-b36a-466f59a1704f" />
+  <Project Path="TestAccessSpecifiers/TestAccessSpecifiers.csproj" Id="f302fe88-4981-4dcc-b912-87b0a84f99e0" />
+</Solution>

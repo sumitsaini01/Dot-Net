@@ -1,0 +1,7 @@
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day2\Properties\bin\Debug\Properties.exe.config
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day2\Properties\bin\Debug\Properties.exe
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day2\Properties\bin\Debug\Properties.pdb
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day2\Properties\obj\Debug\Properties.csproj.AssemblyReference.cache
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day2\Properties\obj\Debug\Properties.csproj.CoreCompileInputs.cache
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day2\Properties\obj\Debug\Properties.exe
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day2\Properties\obj\Debug\Properties.pdb

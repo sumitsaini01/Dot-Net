@@ -1,0 +1,7 @@
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day2\ConstructorsAndObjectInitializers\bin\Debug\ConstructorsAndObjectInitializers.exe.config
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day2\ConstructorsAndObjectInitializers\bin\Debug\ConstructorsAndObjectInitializers.exe
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day2\ConstructorsAndObjectInitializers\bin\Debug\ConstructorsAndObjectInitializers.pdb
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day2\ConstructorsAndObjectInitializers\obj\Debug\ConstructorsAndObjectInitializers.csproj.AssemblyReference.cache
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day2\ConstructorsAndObjectInitializers\obj\Debug\ConstructorsAndObjectInitializers.csproj.CoreCompileInputs.cache
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day2\ConstructorsAndObjectInitializers\obj\Debug\ConstructorsAndObjectInitializers.exe
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day2\ConstructorsAndObjectInitializers\obj\Debug\ConstructorsAndObjectInitializers.pdb
