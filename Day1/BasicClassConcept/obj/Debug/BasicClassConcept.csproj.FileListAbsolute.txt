@@ -1,0 +1,7 @@
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day1\BasicClassConcept\bin\Debug\BasicClassConcept.exe.config
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day1\BasicClassConcept\bin\Debug\BasicClassConcept.exe
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day1\BasicClassConcept\bin\Debug\BasicClassConcept.pdb
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day1\BasicClassConcept\obj\Debug\BasicClassConcept.csproj.AssemblyReference.cache
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day1\BasicClassConcept\obj\Debug\BasicClassConcept.csproj.CoreCompileInputs.cache
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day1\BasicClassConcept\obj\Debug\BasicClassConcept.exe
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day1\BasicClassConcept\obj\Debug\BasicClassConcept.pdb
