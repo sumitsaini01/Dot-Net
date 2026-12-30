@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="ActionFuncPredicate/ActionFuncPredicate.csproj" />
+  <Project Path="ArrayofObjects/ArrayofObjects.csproj" />
+  <Project Path="Collections/Collections.csproj" />
+  <Project Path="Delegates/Delegates.csproj" />
+  <Project Path="SortingArrayOfObjects/SortingArrayOfObjects.csproj" />
+</Solution>

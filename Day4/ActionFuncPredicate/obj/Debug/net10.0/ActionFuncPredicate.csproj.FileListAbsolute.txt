@@ -1,0 +1,49 @@
+D:\Trainings\ActsDec26\Day4\ActionFuncPredicate\bin\Debug\net10.0\ActionFuncPredicate.exe
+D:\Trainings\ActsDec26\Day4\ActionFuncPredicate\bin\Debug\net10.0\ActionFuncPredicate.deps.json
+D:\Trainings\ActsDec26\Day4\ActionFuncPredicate\bin\Debug\net10.0\ActionFuncPredicate.runtimeconfig.json
+D:\Trainings\ActsDec26\Day4\ActionFuncPredicate\bin\Debug\net10.0\ActionFuncPredicate.runtimeconfig.dev.json
+D:\Trainings\ActsDec26\Day4\ActionFuncPredicate\bin\Debug\net10.0\ActionFuncPredicate.dll
+D:\Trainings\ActsDec26\Day4\ActionFuncPredicate\bin\Debug\net10.0\ActionFuncPredicate.pdb
+D:\Trainings\ActsDec26\Day4\ActionFuncPredicate\obj\Debug\net10.0\ActionFuncPredicate.GeneratedMSBuildEditorConfig.editorconfig
+D:\Trainings\ActsDec26\Day4\ActionFuncPredicate\obj\Debug\net10.0\ActionFuncPredicate.AssemblyInfoInputs.cache
+D:\Trainings\ActsDec26\Day4\ActionFuncPredicate\obj\Debug\net10.0\ActionFuncPredicate.AssemblyInfo.cs
+D:\Trainings\ActsDec26\Day4\ActionFuncPredicate\obj\Debug\net10.0\ActionFuncPredicate.csproj.CoreCompileInputs.cache
+D:\Trainings\ActsDec26\Day4\ActionFuncPredicate\obj\Debug\net10.0\ActionFuncPredicate.dll
+D:\Trainings\ActsDec26\Day4\ActionFuncPredicate\obj\Debug\net10.0\refint\ActionFuncPredicate.dll
+D:\Trainings\ActsDec26\Day4\ActionFuncPredicate\obj\Debug\net10.0\ActionFuncPredicate.pdb
+D:\Trainings\ActsDec26\Day4\ActionFuncPredicate\obj\Debug\net10.0\ActionFuncPredicate.genruntimeconfig.cache
+D:\Trainings\ActsDec26\Day4\ActionFuncPredicate\obj\Debug\net10.0\ref\ActionFuncPredicate.dll
+D:\Trainings\ActsDec26\Day4\ActionFuncPredicate\obj\Debug\net10.0\ActionFu.49F7A7DC.Up2Date
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day4\ActionFuncPredicate\obj\Debug\net10.0\ActionFuncPredicate.dll
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day4\ActionFuncPredicate\obj\Debug\net10.0\refint\ActionFuncPredicate.dll
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day4\ActionFuncPredicate\obj\Debug\net10.0\ActionFuncPredicate.pdb
+C:\Users\hp\Downloads\Day4\ActionFuncPredicate\bin\Debug\net10.0\ActionFuncPredicate.exe
+C:\Users\hp\Downloads\Day4\ActionFuncPredicate\bin\Debug\net10.0\ActionFuncPredicate.deps.json
+C:\Users\hp\Downloads\Day4\ActionFuncPredicate\bin\Debug\net10.0\ActionFuncPredicate.runtimeconfig.json
+C:\Users\hp\Downloads\Day4\ActionFuncPredicate\bin\Debug\net10.0\ActionFuncPredicate.runtimeconfig.dev.json
+C:\Users\hp\Downloads\Day4\ActionFuncPredicate\bin\Debug\net10.0\ActionFuncPredicate.dll
+C:\Users\hp\Downloads\Day4\ActionFuncPredicate\bin\Debug\net10.0\ActionFuncPredicate.pdb
+C:\Users\hp\Downloads\Day4\ActionFuncPredicate\obj\Debug\net10.0\ActionFuncPredicate.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hp\Downloads\Day4\ActionFuncPredicate\obj\Debug\net10.0\ActionFuncPredicate.AssemblyInfoInputs.cache
+C:\Users\hp\Downloads\Day4\ActionFuncPredicate\obj\Debug\net10.0\ActionFuncPredicate.AssemblyInfo.cs
+C:\Users\hp\Downloads\Day4\ActionFuncPredicate\obj\Debug\net10.0\ActionFuncPredicate.csproj.CoreCompileInputs.cache
+C:\Users\hp\Downloads\Day4\ActionFuncPredicate\obj\Debug\net10.0\ActionFuncPredicate.dll
+C:\Users\hp\Downloads\Day4\ActionFuncPredicate\obj\Debug\net10.0\refint\ActionFuncPredicate.dll
+C:\Users\hp\Downloads\Day4\ActionFuncPredicate\obj\Debug\net10.0\ActionFuncPredicate.pdb
+C:\Users\hp\Downloads\Day4\ActionFuncPredicate\obj\Debug\net10.0\ActionFuncPredicate.genruntimeconfig.cache
+C:\Users\hp\Downloads\Day4\ActionFuncPredicate\obj\Debug\net10.0\ref\ActionFuncPredicate.dll
+C:\Users\hp\Downloads\Day4\ActionFuncPredicate\obj\Debug\net10.0\ActionFu.49F7A7DC.Up2Date
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day4\ActionFuncPredicate\bin\Debug\net10.0\ActionFuncPredicate.exe
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day4\ActionFuncPredicate\bin\Debug\net10.0\ActionFuncPredicate.deps.json
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day4\ActionFuncPredicate\bin\Debug\net10.0\ActionFuncPredicate.runtimeconfig.json
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day4\ActionFuncPredicate\bin\Debug\net10.0\ActionFuncPredicate.runtimeconfig.dev.json
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day4\ActionFuncPredicate\bin\Debug\net10.0\ActionFuncPredicate.dll
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day4\ActionFuncPredicate\bin\Debug\net10.0\ActionFuncPredicate.pdb
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day4\ActionFuncPredicate\obj\Debug\net10.0\ActionFuncPredicate.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day4\ActionFuncPredicate\obj\Debug\net10.0\ActionFuncPredicate.AssemblyInfoInputs.cache
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day4\ActionFuncPredicate\obj\Debug\net10.0\ActionFuncPredicate.AssemblyInfo.cs
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day4\ActionFuncPredicate\obj\Debug\net10.0\ActionFuncPredicate.csproj.CoreCompileInputs.cache
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day4\ActionFuncPredicate\obj\Debug\net10.0\ActionFuncPredicate.sourcelink.json
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day4\ActionFuncPredicate\obj\Debug\net10.0\ActionFuncPredicate.genruntimeconfig.cache
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day4\ActionFuncPredicate\obj\Debug\net10.0\ref\ActionFuncPredicate.dll
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day4\ActionFuncPredicate\obj\Debug\net10.0\ActionFu.49F7A7DC.Up2Date

@@ -1,0 +1,33 @@
+D:\Trainings\ActsDec26\Day4\SortingArrayOfObjects\bin\Debug\net10.0\SortingArrayOfObjects.exe
+D:\Trainings\ActsDec26\Day4\SortingArrayOfObjects\bin\Debug\net10.0\SortingArrayOfObjects.deps.json
+D:\Trainings\ActsDec26\Day4\SortingArrayOfObjects\bin\Debug\net10.0\SortingArrayOfObjects.runtimeconfig.json
+D:\Trainings\ActsDec26\Day4\SortingArrayOfObjects\bin\Debug\net10.0\SortingArrayOfObjects.runtimeconfig.dev.json
+D:\Trainings\ActsDec26\Day4\SortingArrayOfObjects\bin\Debug\net10.0\SortingArrayOfObjects.dll
+D:\Trainings\ActsDec26\Day4\SortingArrayOfObjects\bin\Debug\net10.0\SortingArrayOfObjects.pdb
+D:\Trainings\ActsDec26\Day4\SortingArrayOfObjects\obj\Debug\net10.0\SortingArrayOfObjects.GeneratedMSBuildEditorConfig.editorconfig
+D:\Trainings\ActsDec26\Day4\SortingArrayOfObjects\obj\Debug\net10.0\SortingArrayOfObjects.AssemblyInfoInputs.cache
+D:\Trainings\ActsDec26\Day4\SortingArrayOfObjects\obj\Debug\net10.0\SortingArrayOfObjects.AssemblyInfo.cs
+D:\Trainings\ActsDec26\Day4\SortingArrayOfObjects\obj\Debug\net10.0\SortingArrayOfObjects.csproj.CoreCompileInputs.cache
+D:\Trainings\ActsDec26\Day4\SortingArrayOfObjects\obj\Debug\net10.0\SortingArrayOfObjects.dll
+D:\Trainings\ActsDec26\Day4\SortingArrayOfObjects\obj\Debug\net10.0\refint\SortingArrayOfObjects.dll
+D:\Trainings\ActsDec26\Day4\SortingArrayOfObjects\obj\Debug\net10.0\SortingArrayOfObjects.pdb
+D:\Trainings\ActsDec26\Day4\SortingArrayOfObjects\obj\Debug\net10.0\SortingArrayOfObjects.genruntimeconfig.cache
+D:\Trainings\ActsDec26\Day4\SortingArrayOfObjects\obj\Debug\net10.0\ref\SortingArrayOfObjects.dll
+D:\Trainings\ActsDec26\Day4\SortingArrayOfObjects\obj\Debug\net10.0\SortingA.8AE3844B.Up2Date
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day4\SortingArrayOfObjects\bin\Debug\net10.0\SortingArrayOfObjects.exe
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day4\SortingArrayOfObjects\bin\Debug\net10.0\SortingArrayOfObjects.deps.json
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day4\SortingArrayOfObjects\bin\Debug\net10.0\SortingArrayOfObjects.runtimeconfig.json
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day4\SortingArrayOfObjects\bin\Debug\net10.0\SortingArrayOfObjects.runtimeconfig.dev.json
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day4\SortingArrayOfObjects\bin\Debug\net10.0\SortingArrayOfObjects.dll
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day4\SortingArrayOfObjects\bin\Debug\net10.0\SortingArrayOfObjects.pdb
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day4\SortingArrayOfObjects\obj\Debug\net10.0\SortingArrayOfObjects.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day4\SortingArrayOfObjects\obj\Debug\net10.0\SortingArrayOfObjects.AssemblyInfoInputs.cache
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day4\SortingArrayOfObjects\obj\Debug\net10.0\SortingArrayOfObjects.AssemblyInfo.cs
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day4\SortingArrayOfObjects\obj\Debug\net10.0\SortingArrayOfObjects.csproj.CoreCompileInputs.cache
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day4\SortingArrayOfObjects\obj\Debug\net10.0\SortingArrayOfObjects.sourcelink.json
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day4\SortingArrayOfObjects\obj\Debug\net10.0\SortingArrayOfObjects.dll
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day4\SortingArrayOfObjects\obj\Debug\net10.0\refint\SortingArrayOfObjects.dll
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day4\SortingArrayOfObjects\obj\Debug\net10.0\SortingArrayOfObjects.pdb
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day4\SortingArrayOfObjects\obj\Debug\net10.0\SortingArrayOfObjects.genruntimeconfig.cache
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day4\SortingArrayOfObjects\obj\Debug\net10.0\ref\SortingArrayOfObjects.dll
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day4\SortingArrayOfObjects\obj\Debug\net10.0\SortingA.8AE3844B.Up2Date

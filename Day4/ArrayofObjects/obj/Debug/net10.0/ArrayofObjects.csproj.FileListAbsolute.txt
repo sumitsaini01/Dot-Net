@@ -1,0 +1,17 @@
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day4\ArrayofObjects\bin\Debug\net10.0\ArrayofObjects.exe
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day4\ArrayofObjects\bin\Debug\net10.0\ArrayofObjects.deps.json
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day4\ArrayofObjects\bin\Debug\net10.0\ArrayofObjects.runtimeconfig.json
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day4\ArrayofObjects\bin\Debug\net10.0\ArrayofObjects.runtimeconfig.dev.json
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day4\ArrayofObjects\bin\Debug\net10.0\ArrayofObjects.dll
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day4\ArrayofObjects\bin\Debug\net10.0\ArrayofObjects.pdb
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day4\ArrayofObjects\obj\Debug\net10.0\ArrayofObjects.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day4\ArrayofObjects\obj\Debug\net10.0\ArrayofObjects.AssemblyInfoInputs.cache
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day4\ArrayofObjects\obj\Debug\net10.0\ArrayofObjects.AssemblyInfo.cs
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day4\ArrayofObjects\obj\Debug\net10.0\ArrayofObjects.csproj.CoreCompileInputs.cache
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day4\ArrayofObjects\obj\Debug\net10.0\ArrayofObjects.sourcelink.json
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day4\ArrayofObjects\obj\Debug\net10.0\ArrayofObjects.dll
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day4\ArrayofObjects\obj\Debug\net10.0\refint\ArrayofObjects.dll
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day4\ArrayofObjects\obj\Debug\net10.0\ArrayofObjects.pdb
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day4\ArrayofObjects\obj\Debug\net10.0\ArrayofObjects.genruntimeconfig.cache
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day4\ArrayofObjects\obj\Debug\net10.0\ref\ArrayofObjects.dll
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day4\ArrayofObjects\obj\Debug\net10.0\ArrayofO.E91AE960.Up2Date
