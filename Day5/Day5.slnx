@@ -1,0 +1,11 @@
+<Solution>
+  <Project Path="AnonymousMethods/AnonymousMethods.csproj" />
+  <Project Path="EventHandling/EventHandling.csproj" />
+  <Project Path="ExceptionHandling/ExceptionHandling.csproj" />
+  <Project Path="ExceptionHandling2/ExceptionHandling2.csproj" />
+  <Project Path="ExtensionMethods/ExtensionMethods.csproj" />
+  <Project Path="Lambdas/Lambdas.csproj" />
+  <Project Path="LanguageFeaturesForLINQ/LanguageFeaturesForLINQ.csproj" />
+  <Project Path="LINQExample1/LINQExample1.csproj" />
+  <Project Path="LINQExample2/LINQExample2.csproj" />
+</Solution>

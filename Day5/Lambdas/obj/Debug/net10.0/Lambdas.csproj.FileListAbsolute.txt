@@ -1,0 +1,17 @@
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day5\Lambdas\bin\Debug\net10.0\Lambdas.exe
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day5\Lambdas\bin\Debug\net10.0\Lambdas.deps.json
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day5\Lambdas\bin\Debug\net10.0\Lambdas.runtimeconfig.json
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day5\Lambdas\bin\Debug\net10.0\Lambdas.runtimeconfig.dev.json
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day5\Lambdas\bin\Debug\net10.0\Lambdas.dll
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day5\Lambdas\bin\Debug\net10.0\Lambdas.pdb
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day5\Lambdas\obj\Debug\net10.0\Lambdas.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day5\Lambdas\obj\Debug\net10.0\Lambdas.AssemblyInfoInputs.cache
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day5\Lambdas\obj\Debug\net10.0\Lambdas.AssemblyInfo.cs
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day5\Lambdas\obj\Debug\net10.0\Lambdas.csproj.CoreCompileInputs.cache
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day5\Lambdas\obj\Debug\net10.0\Lambdas.sourcelink.json
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day5\Lambdas\obj\Debug\net10.0\Lambdas.dll
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day5\Lambdas\obj\Debug\net10.0\refint\Lambdas.dll
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day5\Lambdas\obj\Debug\net10.0\Lambdas.pdb
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day5\Lambdas\obj\Debug\net10.0\Lambdas.genruntimeconfig.cache
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day5\Lambdas\obj\Debug\net10.0\ref\Lambdas.dll
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day5\Lambdas\obj\Debug\net10.0\Lambdas.csproj.Up2Date

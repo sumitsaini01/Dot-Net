@@ -1,0 +1,33 @@
+D:\Trainings\ActsDec26\Day5\EventHandling\bin\Debug\net10.0\EventHandling.exe
+D:\Trainings\ActsDec26\Day5\EventHandling\bin\Debug\net10.0\EventHandling.deps.json
+D:\Trainings\ActsDec26\Day5\EventHandling\bin\Debug\net10.0\EventHandling.runtimeconfig.json
+D:\Trainings\ActsDec26\Day5\EventHandling\bin\Debug\net10.0\EventHandling.runtimeconfig.dev.json
+D:\Trainings\ActsDec26\Day5\EventHandling\bin\Debug\net10.0\EventHandling.dll
+D:\Trainings\ActsDec26\Day5\EventHandling\bin\Debug\net10.0\EventHandling.pdb
+D:\Trainings\ActsDec26\Day5\EventHandling\obj\Debug\net10.0\EventHandling.GeneratedMSBuildEditorConfig.editorconfig
+D:\Trainings\ActsDec26\Day5\EventHandling\obj\Debug\net10.0\EventHandling.AssemblyInfoInputs.cache
+D:\Trainings\ActsDec26\Day5\EventHandling\obj\Debug\net10.0\EventHandling.AssemblyInfo.cs
+D:\Trainings\ActsDec26\Day5\EventHandling\obj\Debug\net10.0\EventHandling.csproj.CoreCompileInputs.cache
+D:\Trainings\ActsDec26\Day5\EventHandling\obj\Debug\net10.0\EventHandling.dll
+D:\Trainings\ActsDec26\Day5\EventHandling\obj\Debug\net10.0\refint\EventHandling.dll
+D:\Trainings\ActsDec26\Day5\EventHandling\obj\Debug\net10.0\EventHandling.pdb
+D:\Trainings\ActsDec26\Day5\EventHandling\obj\Debug\net10.0\EventHandling.genruntimeconfig.cache
+D:\Trainings\ActsDec26\Day5\EventHandling\obj\Debug\net10.0\ref\EventHandling.dll
+D:\Trainings\ActsDec26\Day5\EventHandling\obj\Debug\net10.0\EventHan.7A2202B7.Up2Date
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day5\EventHandling\bin\Debug\net10.0\EventHandling.exe
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day5\EventHandling\bin\Debug\net10.0\EventHandling.deps.json
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day5\EventHandling\bin\Debug\net10.0\EventHandling.runtimeconfig.json
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day5\EventHandling\bin\Debug\net10.0\EventHandling.runtimeconfig.dev.json
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day5\EventHandling\bin\Debug\net10.0\EventHandling.dll
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day5\EventHandling\bin\Debug\net10.0\EventHandling.pdb
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day5\EventHandling\obj\Debug\net10.0\EventHandling.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day5\EventHandling\obj\Debug\net10.0\EventHandling.AssemblyInfoInputs.cache
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day5\EventHandling\obj\Debug\net10.0\EventHandling.AssemblyInfo.cs
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day5\EventHandling\obj\Debug\net10.0\EventHandling.csproj.CoreCompileInputs.cache
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day5\EventHandling\obj\Debug\net10.0\EventHandling.sourcelink.json
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day5\EventHandling\obj\Debug\net10.0\EventHandling.dll
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day5\EventHandling\obj\Debug\net10.0\refint\EventHandling.dll
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day5\EventHandling\obj\Debug\net10.0\EventHandling.pdb
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day5\EventHandling\obj\Debug\net10.0\EventHandling.genruntimeconfig.cache
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day5\EventHandling\obj\Debug\net10.0\ref\EventHandling.dll
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day5\EventHandling\obj\Debug\net10.0\EventHan.7A2202B7.Up2Date

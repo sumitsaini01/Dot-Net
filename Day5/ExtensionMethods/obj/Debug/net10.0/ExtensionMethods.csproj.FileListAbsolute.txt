@@ -1,0 +1,33 @@
+D:\Trainings\ActsDec26\Day5\ExtensionMethods\bin\Debug\net10.0\ExtensionMethods.exe
+D:\Trainings\ActsDec26\Day5\ExtensionMethods\bin\Debug\net10.0\ExtensionMethods.deps.json
+D:\Trainings\ActsDec26\Day5\ExtensionMethods\bin\Debug\net10.0\ExtensionMethods.runtimeconfig.json
+D:\Trainings\ActsDec26\Day5\ExtensionMethods\bin\Debug\net10.0\ExtensionMethods.runtimeconfig.dev.json
+D:\Trainings\ActsDec26\Day5\ExtensionMethods\bin\Debug\net10.0\ExtensionMethods.dll
+D:\Trainings\ActsDec26\Day5\ExtensionMethods\bin\Debug\net10.0\ExtensionMethods.pdb
+D:\Trainings\ActsDec26\Day5\ExtensionMethods\obj\Debug\net10.0\ExtensionMethods.GeneratedMSBuildEditorConfig.editorconfig
+D:\Trainings\ActsDec26\Day5\ExtensionMethods\obj\Debug\net10.0\ExtensionMethods.AssemblyInfoInputs.cache
+D:\Trainings\ActsDec26\Day5\ExtensionMethods\obj\Debug\net10.0\ExtensionMethods.AssemblyInfo.cs
+D:\Trainings\ActsDec26\Day5\ExtensionMethods\obj\Debug\net10.0\ExtensionMethods.csproj.CoreCompileInputs.cache
+D:\Trainings\ActsDec26\Day5\ExtensionMethods\obj\Debug\net10.0\ExtensionMethods.dll
+D:\Trainings\ActsDec26\Day5\ExtensionMethods\obj\Debug\net10.0\refint\ExtensionMethods.dll
+D:\Trainings\ActsDec26\Day5\ExtensionMethods\obj\Debug\net10.0\ExtensionMethods.pdb
+D:\Trainings\ActsDec26\Day5\ExtensionMethods\obj\Debug\net10.0\ExtensionMethods.genruntimeconfig.cache
+D:\Trainings\ActsDec26\Day5\ExtensionMethods\obj\Debug\net10.0\ref\ExtensionMethods.dll
+D:\Trainings\ActsDec26\Day5\ExtensionMethods\obj\Debug\net10.0\Extensio.71EAAA65.Up2Date
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day5\ExtensionMethods\bin\Debug\net10.0\ExtensionMethods.exe
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day5\ExtensionMethods\bin\Debug\net10.0\ExtensionMethods.deps.json
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day5\ExtensionMethods\bin\Debug\net10.0\ExtensionMethods.runtimeconfig.json
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day5\ExtensionMethods\bin\Debug\net10.0\ExtensionMethods.runtimeconfig.dev.json
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day5\ExtensionMethods\bin\Debug\net10.0\ExtensionMethods.dll
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day5\ExtensionMethods\bin\Debug\net10.0\ExtensionMethods.pdb
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day5\ExtensionMethods\obj\Debug\net10.0\ExtensionMethods.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day5\ExtensionMethods\obj\Debug\net10.0\ExtensionMethods.AssemblyInfoInputs.cache
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day5\ExtensionMethods\obj\Debug\net10.0\ExtensionMethods.AssemblyInfo.cs
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day5\ExtensionMethods\obj\Debug\net10.0\ExtensionMethods.csproj.CoreCompileInputs.cache
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day5\ExtensionMethods\obj\Debug\net10.0\ExtensionMethods.sourcelink.json
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day5\ExtensionMethods\obj\Debug\net10.0\ExtensionMethods.dll
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day5\ExtensionMethods\obj\Debug\net10.0\refint\ExtensionMethods.dll
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day5\ExtensionMethods\obj\Debug\net10.0\ExtensionMethods.pdb
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day5\ExtensionMethods\obj\Debug\net10.0\ExtensionMethods.genruntimeconfig.cache
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day5\ExtensionMethods\obj\Debug\net10.0\ref\ExtensionMethods.dll
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day5\ExtensionMethods\obj\Debug\net10.0\Extensio.71EAAA65.Up2Date

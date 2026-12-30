@@ -1,0 +1,33 @@
+D:\Trainings\ActsDec26\Day5\ExceptionHandling2\bin\Debug\net10.0\ExceptionHandling2.exe
+D:\Trainings\ActsDec26\Day5\ExceptionHandling2\bin\Debug\net10.0\ExceptionHandling2.deps.json
+D:\Trainings\ActsDec26\Day5\ExceptionHandling2\bin\Debug\net10.0\ExceptionHandling2.runtimeconfig.json
+D:\Trainings\ActsDec26\Day5\ExceptionHandling2\bin\Debug\net10.0\ExceptionHandling2.runtimeconfig.dev.json
+D:\Trainings\ActsDec26\Day5\ExceptionHandling2\bin\Debug\net10.0\ExceptionHandling2.dll
+D:\Trainings\ActsDec26\Day5\ExceptionHandling2\bin\Debug\net10.0\ExceptionHandling2.pdb
+D:\Trainings\ActsDec26\Day5\ExceptionHandling2\obj\Debug\net10.0\ExceptionHandling2.GeneratedMSBuildEditorConfig.editorconfig
+D:\Trainings\ActsDec26\Day5\ExceptionHandling2\obj\Debug\net10.0\ExceptionHandling2.AssemblyInfoInputs.cache
+D:\Trainings\ActsDec26\Day5\ExceptionHandling2\obj\Debug\net10.0\ExceptionHandling2.AssemblyInfo.cs
+D:\Trainings\ActsDec26\Day5\ExceptionHandling2\obj\Debug\net10.0\ExceptionHandling2.csproj.CoreCompileInputs.cache
+D:\Trainings\ActsDec26\Day5\ExceptionHandling2\obj\Debug\net10.0\ExceptionHandling2.dll
+D:\Trainings\ActsDec26\Day5\ExceptionHandling2\obj\Debug\net10.0\refint\ExceptionHandling2.dll
+D:\Trainings\ActsDec26\Day5\ExceptionHandling2\obj\Debug\net10.0\ExceptionHandling2.pdb
+D:\Trainings\ActsDec26\Day5\ExceptionHandling2\obj\Debug\net10.0\ExceptionHandling2.genruntimeconfig.cache
+D:\Trainings\ActsDec26\Day5\ExceptionHandling2\obj\Debug\net10.0\ref\ExceptionHandling2.dll
+D:\Trainings\ActsDec26\Day5\ExceptionHandling2\obj\Debug\net10.0\Exceptio.B638F314.Up2Date
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day5\ExceptionHandling2\bin\Debug\net10.0\ExceptionHandling2.exe
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day5\ExceptionHandling2\bin\Debug\net10.0\ExceptionHandling2.deps.json
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day5\ExceptionHandling2\bin\Debug\net10.0\ExceptionHandling2.runtimeconfig.json
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day5\ExceptionHandling2\bin\Debug\net10.0\ExceptionHandling2.runtimeconfig.dev.json
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day5\ExceptionHandling2\bin\Debug\net10.0\ExceptionHandling2.dll
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day5\ExceptionHandling2\bin\Debug\net10.0\ExceptionHandling2.pdb
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day5\ExceptionHandling2\obj\Debug\net10.0\ExceptionHandling2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day5\ExceptionHandling2\obj\Debug\net10.0\ExceptionHandling2.AssemblyInfoInputs.cache
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day5\ExceptionHandling2\obj\Debug\net10.0\ExceptionHandling2.AssemblyInfo.cs
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day5\ExceptionHandling2\obj\Debug\net10.0\ExceptionHandling2.csproj.CoreCompileInputs.cache
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day5\ExceptionHandling2\obj\Debug\net10.0\ExceptionHandling2.sourcelink.json
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day5\ExceptionHandling2\obj\Debug\net10.0\ExceptionHandling2.dll
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day5\ExceptionHandling2\obj\Debug\net10.0\refint\ExceptionHandling2.dll
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day5\ExceptionHandling2\obj\Debug\net10.0\ExceptionHandling2.pdb
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day5\ExceptionHandling2\obj\Debug\net10.0\ExceptionHandling2.genruntimeconfig.cache
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day5\ExceptionHandling2\obj\Debug\net10.0\ref\ExceptionHandling2.dll
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day5\ExceptionHandling2\obj\Debug\net10.0\Exceptio.B638F314.Up2Date

@@ -1,0 +1,33 @@
+D:\Trainings\ActsDec26\Day5\LanguageFeaturesForLINQ\bin\Debug\net10.0\LanguageFeaturesForLINQ.exe
+D:\Trainings\ActsDec26\Day5\LanguageFeaturesForLINQ\bin\Debug\net10.0\LanguageFeaturesForLINQ.deps.json
+D:\Trainings\ActsDec26\Day5\LanguageFeaturesForLINQ\bin\Debug\net10.0\LanguageFeaturesForLINQ.runtimeconfig.json
+D:\Trainings\ActsDec26\Day5\LanguageFeaturesForLINQ\bin\Debug\net10.0\LanguageFeaturesForLINQ.runtimeconfig.dev.json
+D:\Trainings\ActsDec26\Day5\LanguageFeaturesForLINQ\bin\Debug\net10.0\LanguageFeaturesForLINQ.dll
+D:\Trainings\ActsDec26\Day5\LanguageFeaturesForLINQ\bin\Debug\net10.0\LanguageFeaturesForLINQ.pdb
+D:\Trainings\ActsDec26\Day5\LanguageFeaturesForLINQ\obj\Debug\net10.0\LanguageFeaturesForLINQ.GeneratedMSBuildEditorConfig.editorconfig
+D:\Trainings\ActsDec26\Day5\LanguageFeaturesForLINQ\obj\Debug\net10.0\LanguageFeaturesForLINQ.AssemblyInfoInputs.cache
+D:\Trainings\ActsDec26\Day5\LanguageFeaturesForLINQ\obj\Debug\net10.0\LanguageFeaturesForLINQ.AssemblyInfo.cs
+D:\Trainings\ActsDec26\Day5\LanguageFeaturesForLINQ\obj\Debug\net10.0\LanguageFeaturesForLINQ.csproj.CoreCompileInputs.cache
+D:\Trainings\ActsDec26\Day5\LanguageFeaturesForLINQ\obj\Debug\net10.0\LanguageFeaturesForLINQ.dll
+D:\Trainings\ActsDec26\Day5\LanguageFeaturesForLINQ\obj\Debug\net10.0\refint\LanguageFeaturesForLINQ.dll
+D:\Trainings\ActsDec26\Day5\LanguageFeaturesForLINQ\obj\Debug\net10.0\LanguageFeaturesForLINQ.pdb
+D:\Trainings\ActsDec26\Day5\LanguageFeaturesForLINQ\obj\Debug\net10.0\LanguageFeaturesForLINQ.genruntimeconfig.cache
+D:\Trainings\ActsDec26\Day5\LanguageFeaturesForLINQ\obj\Debug\net10.0\ref\LanguageFeaturesForLINQ.dll
+D:\Trainings\ActsDec26\Day5\LanguageFeaturesForLINQ\obj\Debug\net10.0\Language.C894A37C.Up2Date
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day5\LanguageFeaturesForLINQ\bin\Debug\net10.0\LanguageFeaturesForLINQ.exe
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day5\LanguageFeaturesForLINQ\bin\Debug\net10.0\LanguageFeaturesForLINQ.deps.json
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day5\LanguageFeaturesForLINQ\bin\Debug\net10.0\LanguageFeaturesForLINQ.runtimeconfig.json
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day5\LanguageFeaturesForLINQ\bin\Debug\net10.0\LanguageFeaturesForLINQ.runtimeconfig.dev.json
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day5\LanguageFeaturesForLINQ\bin\Debug\net10.0\LanguageFeaturesForLINQ.dll
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day5\LanguageFeaturesForLINQ\bin\Debug\net10.0\LanguageFeaturesForLINQ.pdb
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day5\LanguageFeaturesForLINQ\obj\Debug\net10.0\LanguageFeaturesForLINQ.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day5\LanguageFeaturesForLINQ\obj\Debug\net10.0\LanguageFeaturesForLINQ.AssemblyInfoInputs.cache
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day5\LanguageFeaturesForLINQ\obj\Debug\net10.0\LanguageFeaturesForLINQ.AssemblyInfo.cs
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day5\LanguageFeaturesForLINQ\obj\Debug\net10.0\LanguageFeaturesForLINQ.csproj.CoreCompileInputs.cache
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day5\LanguageFeaturesForLINQ\obj\Debug\net10.0\LanguageFeaturesForLINQ.sourcelink.json
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day5\LanguageFeaturesForLINQ\obj\Debug\net10.0\LanguageFeaturesForLINQ.dll
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day5\LanguageFeaturesForLINQ\obj\Debug\net10.0\refint\LanguageFeaturesForLINQ.dll
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day5\LanguageFeaturesForLINQ\obj\Debug\net10.0\LanguageFeaturesForLINQ.pdb
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day5\LanguageFeaturesForLINQ\obj\Debug\net10.0\LanguageFeaturesForLINQ.genruntimeconfig.cache
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day5\LanguageFeaturesForLINQ\obj\Debug\net10.0\ref\LanguageFeaturesForLINQ.dll
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day5\LanguageFeaturesForLINQ\obj\Debug\net10.0\Language.C894A37C.Up2Date

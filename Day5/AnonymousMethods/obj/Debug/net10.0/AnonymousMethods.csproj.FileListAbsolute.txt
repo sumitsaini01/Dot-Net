@@ -1,0 +1,33 @@
+D:\Trainings\ActsDec26\Day5\AnonymousMethods\bin\Debug\net10.0\AnonymousMethods.exe
+D:\Trainings\ActsDec26\Day5\AnonymousMethods\bin\Debug\net10.0\AnonymousMethods.deps.json
+D:\Trainings\ActsDec26\Day5\AnonymousMethods\bin\Debug\net10.0\AnonymousMethods.runtimeconfig.json
+D:\Trainings\ActsDec26\Day5\AnonymousMethods\bin\Debug\net10.0\AnonymousMethods.runtimeconfig.dev.json
+D:\Trainings\ActsDec26\Day5\AnonymousMethods\bin\Debug\net10.0\AnonymousMethods.dll
+D:\Trainings\ActsDec26\Day5\AnonymousMethods\bin\Debug\net10.0\AnonymousMethods.pdb
+D:\Trainings\ActsDec26\Day5\AnonymousMethods\obj\Debug\net10.0\AnonymousMethods.GeneratedMSBuildEditorConfig.editorconfig
+D:\Trainings\ActsDec26\Day5\AnonymousMethods\obj\Debug\net10.0\AnonymousMethods.AssemblyInfoInputs.cache
+D:\Trainings\ActsDec26\Day5\AnonymousMethods\obj\Debug\net10.0\AnonymousMethods.AssemblyInfo.cs
+D:\Trainings\ActsDec26\Day5\AnonymousMethods\obj\Debug\net10.0\AnonymousMethods.csproj.CoreCompileInputs.cache
+D:\Trainings\ActsDec26\Day5\AnonymousMethods\obj\Debug\net10.0\AnonymousMethods.dll
+D:\Trainings\ActsDec26\Day5\AnonymousMethods\obj\Debug\net10.0\refint\AnonymousMethods.dll
+D:\Trainings\ActsDec26\Day5\AnonymousMethods\obj\Debug\net10.0\AnonymousMethods.pdb
+D:\Trainings\ActsDec26\Day5\AnonymousMethods\obj\Debug\net10.0\AnonymousMethods.genruntimeconfig.cache
+D:\Trainings\ActsDec26\Day5\AnonymousMethods\obj\Debug\net10.0\ref\AnonymousMethods.dll
+D:\Trainings\ActsDec26\Day5\AnonymousMethods\obj\Debug\net10.0\Anonymou.290E9412.Up2Date
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day5\AnonymousMethods\bin\Debug\net10.0\AnonymousMethods.exe
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day5\AnonymousMethods\bin\Debug\net10.0\AnonymousMethods.deps.json
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day5\AnonymousMethods\bin\Debug\net10.0\AnonymousMethods.runtimeconfig.json
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day5\AnonymousMethods\bin\Debug\net10.0\AnonymousMethods.runtimeconfig.dev.json
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day5\AnonymousMethods\bin\Debug\net10.0\AnonymousMethods.dll
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day5\AnonymousMethods\bin\Debug\net10.0\AnonymousMethods.pdb
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day5\AnonymousMethods\obj\Debug\net10.0\AnonymousMethods.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day5\AnonymousMethods\obj\Debug\net10.0\AnonymousMethods.AssemblyInfoInputs.cache
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day5\AnonymousMethods\obj\Debug\net10.0\AnonymousMethods.AssemblyInfo.cs
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day5\AnonymousMethods\obj\Debug\net10.0\AnonymousMethods.csproj.CoreCompileInputs.cache
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day5\AnonymousMethods\obj\Debug\net10.0\AnonymousMethods.sourcelink.json
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day5\AnonymousMethods\obj\Debug\net10.0\AnonymousMethods.dll
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day5\AnonymousMethods\obj\Debug\net10.0\refint\AnonymousMethods.dll
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day5\AnonymousMethods\obj\Debug\net10.0\AnonymousMethods.pdb
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day5\AnonymousMethods\obj\Debug\net10.0\AnonymousMethods.genruntimeconfig.cache
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day5\AnonymousMethods\obj\Debug\net10.0\ref\AnonymousMethods.dll
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day5\AnonymousMethods\obj\Debug\net10.0\Anonymou.290E9412.Up2Date
