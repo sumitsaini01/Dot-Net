@@ -1,0 +1,33 @@
+D:\Trainings\ActsDec26\Day6\ThreadingExamples\bin\Debug\net10.0\ThreadingExamples.exe
+D:\Trainings\ActsDec26\Day6\ThreadingExamples\bin\Debug\net10.0\ThreadingExamples.deps.json
+D:\Trainings\ActsDec26\Day6\ThreadingExamples\bin\Debug\net10.0\ThreadingExamples.runtimeconfig.json
+D:\Trainings\ActsDec26\Day6\ThreadingExamples\bin\Debug\net10.0\ThreadingExamples.runtimeconfig.dev.json
+D:\Trainings\ActsDec26\Day6\ThreadingExamples\bin\Debug\net10.0\ThreadingExamples.dll
+D:\Trainings\ActsDec26\Day6\ThreadingExamples\bin\Debug\net10.0\ThreadingExamples.pdb
+D:\Trainings\ActsDec26\Day6\ThreadingExamples\obj\Debug\net10.0\ThreadingExamples.GeneratedMSBuildEditorConfig.editorconfig
+D:\Trainings\ActsDec26\Day6\ThreadingExamples\obj\Debug\net10.0\ThreadingExamples.AssemblyInfoInputs.cache
+D:\Trainings\ActsDec26\Day6\ThreadingExamples\obj\Debug\net10.0\ThreadingExamples.AssemblyInfo.cs
+D:\Trainings\ActsDec26\Day6\ThreadingExamples\obj\Debug\net10.0\ThreadingExamples.csproj.CoreCompileInputs.cache
+D:\Trainings\ActsDec26\Day6\ThreadingExamples\obj\Debug\net10.0\ThreadingExamples.dll
+D:\Trainings\ActsDec26\Day6\ThreadingExamples\obj\Debug\net10.0\refint\ThreadingExamples.dll
+D:\Trainings\ActsDec26\Day6\ThreadingExamples\obj\Debug\net10.0\ThreadingExamples.pdb
+D:\Trainings\ActsDec26\Day6\ThreadingExamples\obj\Debug\net10.0\ThreadingExamples.genruntimeconfig.cache
+D:\Trainings\ActsDec26\Day6\ThreadingExamples\obj\Debug\net10.0\ref\ThreadingExamples.dll
+D:\Trainings\ActsDec26\Day6\ThreadingExamples\obj\Debug\net10.0\Threadin.3F04BC76.Up2Date
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day6\ThreadingExamples\bin\Debug\net10.0\ThreadingExamples.exe
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day6\ThreadingExamples\bin\Debug\net10.0\ThreadingExamples.deps.json
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day6\ThreadingExamples\bin\Debug\net10.0\ThreadingExamples.runtimeconfig.json
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day6\ThreadingExamples\bin\Debug\net10.0\ThreadingExamples.runtimeconfig.dev.json
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day6\ThreadingExamples\bin\Debug\net10.0\ThreadingExamples.dll
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day6\ThreadingExamples\bin\Debug\net10.0\ThreadingExamples.pdb
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day6\ThreadingExamples\obj\Debug\net10.0\ThreadingExamples.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day6\ThreadingExamples\obj\Debug\net10.0\ThreadingExamples.AssemblyInfoInputs.cache
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day6\ThreadingExamples\obj\Debug\net10.0\ThreadingExamples.AssemblyInfo.cs
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day6\ThreadingExamples\obj\Debug\net10.0\ThreadingExamples.csproj.CoreCompileInputs.cache
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day6\ThreadingExamples\obj\Debug\net10.0\ThreadingExamples.sourcelink.json
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day6\ThreadingExamples\obj\Debug\net10.0\ThreadingExamples.dll
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day6\ThreadingExamples\obj\Debug\net10.0\refint\ThreadingExamples.dll
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day6\ThreadingExamples\obj\Debug\net10.0\ThreadingExamples.pdb
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day6\ThreadingExamples\obj\Debug\net10.0\ThreadingExamples.genruntimeconfig.cache
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day6\ThreadingExamples\obj\Debug\net10.0\ref\ThreadingExamples.dll
+C:\Users\hp\OneDrive\Desktop\Dot Net\Day6\ThreadingExamples\obj\Debug\net10.0\Threadin.3F04BC76.Up2Date

@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="LINQExample2/LINQExample2.csproj" />
+  <Project Path="LockIn9/LockIn9.csproj" />
+  <Project Path="SynchronizationInThreads/SynchronizationInThreads.csproj" />
+  <Project Path="ThreadingExamples/ThreadingExamples.csproj" />
+  <Project Path="WorkingWithTasks/WorkingWithTasks.csproj" />
+</Solution>
