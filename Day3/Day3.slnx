@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="AbstractClasses/AbstractClasses.csproj" Id="d04a32e9-4821-4ec3-adf9-5d349be99721" />
+  <Project Path="InheritanceExample/InheritanceExample.csproj" Id="6c62bc6c-d3b2-40b3-93fa-35f560192e72" />
+  <Project Path="Interfaces1/Interfaces1.csproj" Id="4ea73818-b41d-4551-855b-b1981b9b5b87" />
+  <Project Path="OverloadingHidingAndOverriding/OverloadingHidingAndOverriding.csproj" Id="2ad2ad37-354d-481c-9c9d-363933f2b813" />
+</Solution>
